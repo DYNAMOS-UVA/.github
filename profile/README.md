@@ -44,6 +44,12 @@ This is a hub of projects related to DYNAMOS (Dynamically Adaptive Microservice-
    This work intially adjusted the [Scattered Directive](https://github.com/DYNAMOS-UVA/Scattered-Directive) VFL implementation to work on the offline (not FABRIC) DYNAMOS installation. Moreover, this work introduced two optional PET microservices that are integrated in the VFL use case. Specifically the two implemented PETs are an Anonymization service and a Differential Privacy service.
    - **Original author:** Jiyan Tam
 
+### Repositories lineage
+
+The following diagram gives an overview of the lineage of DYNAMOS and the subsequent projects.
+
+<img src="Lineage_plots/DYNAMOS_lineage_v2.drawio.png" width="100%" alt="DYNAMOS and subsequent projects lineage diagram">
+
 ## [Publications](https://github.com/DYNAMOS-UVA/DYNAMOS/tree/main/docs/papers) 
 
 1. <a id="publication-1"></a> Stutterheim, Jorrit, Aleandro Mifsud, and Ana Oprescu. **"Dynamos: dynamic microservice composition for data-exchange systems, lessons learned."** 2024 IEEE 21st International Conference on Software Architecture Companion (ICSA-C). IEEE, 2024.

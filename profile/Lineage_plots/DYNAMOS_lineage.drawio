@@ -1,0 +1,88 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="ggVKkkNCvKHGaHjqV3cF">
+    <mxGraphModel dx="2330" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;gradientColor=none;opacity=50;opacityGroup=1;" value="" vertex="1">
+          <mxGeometry height="425" width="540" x="-290" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DYNAMOS (original)&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;https://github.com/Jorrit05/DYNAMOS&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="260" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;Scattered Directive:&lt;br&gt;DYNAMOS + FABRIC&lt;br&gt;https://github.com/DYNAMOS-UVA/Scattered-Directive&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="-40" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DYNAMOS + DSP protocol&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;https://github.com/DYNAMOS-UVA/DYNAMOS&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="480" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DYNAMOS + monitoring&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;https://github.com/DYNAMOS-UVA/EnergyEfficiency_DYNAMOS&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="260" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DYNAMOS + FABRIC + monitoring&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;https://github.com/DYNAMOS-UVA/scattered-directive-energy-monitoring&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="20" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-6" edge="1" parent="1" source="XbuPflFQUBxNS0-vPxzB-1" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XbuPflFQUBxNS0-vPxzB-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="410" y="460" as="sourcePoint" />
+            <mxPoint x="460" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-7" edge="1" parent="1" source="XbuPflFQUBxNS0-vPxzB-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XbuPflFQUBxNS0-vPxzB-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="534" y="270" as="sourcePoint" />
+            <mxPoint x="320" y="369" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-8" edge="1" parent="1" source="XbuPflFQUBxNS0-vPxzB-1" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XbuPflFQUBxNS0-vPxzB-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="724" y="260" as="sourcePoint" />
+            <mxPoint x="510" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-9" edge="1" parent="1" source="XbuPflFQUBxNS0-vPxzB-2" style="endArrow=classic;html=1;rounded=0;exitX=0.467;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.41;entryY=-0.008;entryDx=0;entryDy=0;entryPerimeter=0;" target="XbuPflFQUBxNS0-vPxzB-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="594" y="650" as="sourcePoint" />
+            <mxPoint x="380" y="749" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-10" edge="1" parent="1" source="XbuPflFQUBxNS0-vPxzB-4" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="XbuPflFQUBxNS0-vPxzB-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="674" y="630" as="sourcePoint" />
+            <mxPoint x="460" y="729" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XbuPflFQUBxNS0-vPxzB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;VFL&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="-260" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="Cd7NcaLnvnCo-Y3Vpzmm-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;span style=&quot;text-decoration-line: inherit; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;DYNAMOS w eFLINT reasoner&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;https://github.com/DYNAMOS-UVA/DYNAMOS-eflint&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="700" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Cd7NcaLnvnCo-Y3Vpzmm-2" edge="1" parent="1" source="XbuPflFQUBxNS0-vPxzB-1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;exitX=0.943;exitY=0.733;exitDx=0;exitDy=0;exitPerimeter=0;" target="Cd7NcaLnvnCo-Y3Vpzmm-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="650" y="280" as="sourcePoint" />
+            <mxPoint x="846" y="388" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Cd7NcaLnvnCo-Y3Vpzmm-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;eFLINT&lt;/div&gt;&lt;div style=&quot;&quot;&gt;https://gitlab.com/eflint&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="700" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Cd7NcaLnvnCo-Y3Vpzmm-4" edge="1" parent="1" source="Cd7NcaLnvnCo-Y3Vpzmm-3" style="endArrow=classic;html=1;rounded=0;" target="Cd7NcaLnvnCo-Y3Vpzmm-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1074" y="280" as="sourcePoint" />
+            <mxPoint x="650" y="379" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Cd7NcaLnvnCo-Y3Vpzmm-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;text-decoration-line: inherit;&quot;&gt;&lt;br&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;DYNAMOS &amp;amp; PETs&lt;br&gt;https://github.com/DYNAMOS-UVA/DYNAMOS-jiyan/tree/thesisJiyan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="210" x="-270" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Cd7NcaLnvnCo-Y3Vpzmm-6" edge="1" parent="1" source="XbuPflFQUBxNS0-vPxzB-1" style="endArrow=classic;html=1;rounded=0;exitX=0.029;exitY=0.667;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.79;entryY=0.1;entryDx=0;entryDy=0;entryPerimeter=0;" target="Cd7NcaLnvnCo-Y3Vpzmm-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="444" y="280" as="sourcePoint" />
+            <mxPoint x="200" y="379" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
