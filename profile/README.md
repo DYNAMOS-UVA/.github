@@ -7,6 +7,10 @@ This is a hub of projects related to DYNAMOS (Dynamically Adaptive Microservice-
 A microservice-based proof-of-concept implementation of the DYNAMOS middleware for dynamically adaptive data-exchange systems. This repository contains the core services, deployment manifests and example archetypes used during the thesis work and demos. 
     - **Original authors:** Jorrit Stutterheim, Aleandro Mifsud 
 
+- [Scattered Directive Energy Monitoring](https://github.com/DYNAMOS-UVA/scattered-directive-energy-monitoring)
+This repository expands on the earlier work in [Scattered Directive](https://github.com/DYNAMOS-UVA/Scattered-Directive) and [Energy Efficient DYNAMOS](https://github.com/DYNAMOS-UVA/EnergyEfficiency_DYNAMOS). It studies tradeoffs among VFL algorithms in terms of energy efficiency, carbon emissions, privacy measures, and time efficiency. In particular, it includes the VFL execution strategies FedBCD, overlap-FedBCD, and FedEncrypt. See the [thesis](https://scripties.uba.uva.nl/search?id=record_58381) for more details. It includes scripts for running on FABRIC and in a local environment. 
+    - **Original author:** Evangelos Pipilikas
+
 - [Scattered Directive](https://github.com/DYNAMOS-UVA/Scattered-Directive)
 is an automated and reproducible framework to deploy the DYNAMOS digital data marketplace on research testbeds (e.g., FABRIC). It automates setup steps such as node reservation, configuration and deployment of DYNAMOS archetypes so researchers can reproduce experiments without manual provisioning. The repository includes profiles, automation scripts and an example archetype for Vertical Federated Learning that demonstrates shared execution via a Trusted Third Party (TTP).
     - **Original author:** Jake Jongejans 
@@ -36,6 +40,9 @@ This work intially adjusted the [Scattered Directive](https://github.com/DYNAMOS
 5. Alexandros Koufakis, Collin Poetoehena, Tom van Engers, and Ana Oprescu. **"An Empirical Study of Energy Efficiency Monitoring for Complex Container-Based Systems"**, 10th International Workshop on Green and Sustainable Software (GREENS’26)
     - [PDF](https://github.com/DYNAMOS-UVA/DYNAMOS/blob/main/docs/papers/misc/Energy_efficient_monitoring_GREENS.pdf)
     - [link](https://dl.acm.org/doi/10.1145/3786148.3788628)
+6. Evangelos Pipilikas, Alexandros Koufakis, and Ana Oprescu. **Towards Efficient Vertical Federated Learning on Distributed Scientific Infrastructure**, SC26-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis. IEEE, 2026.
+    - [PDF provisional](https://github.com/DYNAMOS-UVA/scattered-directive-energy-monitoring/blob/baseline-eflint-2/docs/papers/INDIS_2026_communication_efficient_VFL.pdf)
+    - [To be published](https://scinet.supercomputing.org/community/indis/indis-2026-workshop-program/)
 
 
 <!-- ### Upcoming (accepted for publication)
@@ -54,6 +61,9 @@ This work intially adjusted the [Scattered Directive](https://github.com/DYNAMOS
 4. FL Disagreement Resolutions
     - https://scripties.uba.uva.nl/search?id=record_56491 
     - Daan Rosendal
+5. Green policy-aware Vertical Federated Learning in distributed environment
+    - https://scripties.uba.uva.nl/search?id=record_58381
+    - Evangelos Pipilikas
 
 ## Demonstrations & More Material:
 - [SuperComputing 2026](../Demonstration_material/SC_2026/SC2026.md): Team demonstration at CIENA booth
@@ -62,6 +72,4 @@ This work intially adjusted the [Scattered Directive](https://github.com/DYNAMOS
 - [RENCI webinar](../Demonstration_material/RENCI_webinar/RENCI_webinar_25.md): Federated Learning with microservices
 - [SuperComputing 2024](../Demonstration_material/SC_2024/SC2024.md): Microservices-based FABRIC implementation of Collaborative Model Training Scenario  with Vertical Federated Learning
 - [SuperComputing 2023](../Demonstration_material/SC_2023/SC2023.md): Dynamos: Dynamically Adaptive Microservice-based OS
-
-
 
